@@ -1,0 +1,17 @@
+[
+  {
+    "query": "dhan me leaf folder ke liye kya kare abhi",
+    "script": "roman",
+    "snippet": "Rice leaf folder (Cnaphalocrocis medinalis) management requires field monitoring, avoiding excess nitrogen fertilizer, and consulting the nearest KVK or Kisan Call Centre (1800-180-1551) for local advisory."
+  },
+  {
+    "query": "गेहूं में पीला रतुआ कब आता है और क्या करना चाहिए",
+    "script": "native",
+    "snippet": "PM-KISAN provides Rs 6,000 per year in three equal instalments to eligible landholding farmer families."
+  },
+  {
+    "query": "kapas me bollworm ki dawai ka dose kya hai",
+    "script": "roman",
+    "snippet": ""
+  }
+]

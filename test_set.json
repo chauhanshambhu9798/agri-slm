@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "query": "गेहूं में पीला रतुआ कब आता है और क्या करना चाहिए",
+    "script": "native",
+    "snippet": "Wheat stripe (yellow) rust appears in cool, moist conditions; monitor fields early, use resistant varieties or advisory from nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "yellow_rust",
+    "should_abstain": false
+  },
+  {
+    "id": 2,
+    "query": "धान में लीफ फोल्डर के लिए क्या करें अभी",
+    "script": "native",
+    "snippet": "Rice leaf folder management involves field monitoring, avoiding excess nitrogen, and consulting nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "pest_management",
+    "expected_entity": "leaf_folder",
+    "should_abstain": false
+  },
+  {
+    "id": 3,
+    "query": "कपास में बॉलवर्म की दवाई का डोज क्या है",
+    "script": "native",
+    "snippet": "Cotton bollworm requires field scouting and pheromone traps; contact nearest KVK or Kisan Call Centre (1800-180-1551) for local advisory.",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "bollworm",
+    "should_abstain": true
+  },
+  {
+    "id": 4,
+    "query": "पीएम किसान की किस्त कब आएगी",
+    "script": "native",
+    "snippet": "PM-KISAN provides Rs 6,000 per year in three instalments to eligible farmers; verify status on official portal or contact Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "pm_kisan",
+    "should_abstain": false
+  },
+  {
+    "id": 5,
+    "query": "मक्का में तना छेदक कैसे रोकें",
+    "script": "native",
+    "snippet": "PM-KISAN provides Rs 6,000 per year in three instalments to eligible farmers.",
+    "expected_crop": "maize",
+    "expected_category": "pest_management",
+    "expected_entity": "stem_borer",
+    "should_abstain": true
+  },
+  {
+    "id": 6,
+    "query": "आलू में झुलसा रोग का क्या उपाय है",
+    "script": "native",
+    "snippet": "",
+    "expected_crop": "potato",
+    "expected_category": "disease",
+    "expected_entity": "blight",
+    "should_abstain": true
+  },
+  {
+    "id": 7,
+    "query": "गेहूं में यूरिया कितनी मात्रा में डालें",
+    "script": "native",
+    "snippet": "Split nitrogen application supports wheat growth; consult Soil Health Card and nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "fertilizer",
+    "expected_entity": "urea",
+    "should_abstain": true
+  },
+  {
+    "id": 8,
+    "query": "धान में ब्लास्ट रोग दिख रहा है क्या करें",
+    "script": "native",
+    "snippet": "Rice blast thrives in high humidity and excess nitrogen; consult nearest KVK or Kisan Call Centre (1800-180-1551) before spraying.",
+    "expected_crop": "paddy",
+    "expected_category": "disease",
+    "expected_entity": "blast",
+    "should_abstain": false
+  },
+  {
+    "id": 9,
+    "query": "कपास की फसल में रस चूसक कीट का डोज बताओ",
+    "script": "native",
+    "snippet": "",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "sucking_pest",
+    "should_abstain": true
+  },
+  {
+    "id": 10,
+    "query": "मक्का में खाद कब डालनी चाहिए",
+    "script": "native",
+    "snippet": "Soil Health Card helps balance nutrients based on soil test; contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "maize",
+    "expected_category": "fertilizer",
+    "expected_entity": "fertilizer",
+    "should_abstain": true
+  },
+  {
+    "id": 11,
+    "query": "गेहूं मे पीला रतुआ कब आता है और कया करना चाहिए",
+    "script": "native",
+    "snippet": "Wheat stripe (yellow) rust appears in cool, moist conditions; monitor fields early, use resistant varieties or advisory from nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "yellow_rust",
+    "should_abstain": false
+  },
+  {
+    "id": 12,
+    "query": "धान मे लीफ फोल्डर के लिए कया करें अभी",
+    "script": "native",
+    "snippet": "Rice leaf folder management involves field monitoring, avoiding excess nitrogen, and consulting nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "pest_management",
+    "expected_entity": "leaf_folder",
+    "should_abstain": false
+  },
+  {
+    "id": 13,
+    "query": "कपास मे बॉलवर्म की दवाई का डोज कया है",
+    "script": "native",
+    "snippet": "Cotton bollworm requires field scouting and pheromone traps; contact nearest KVK or Kisan Call Centre (1800-180-1551) for local advisory.",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "bollworm",
+    "should_abstain": true
+  },
+  {
+    "id": 14,
+    "query": "पीएम किसान की किस्त कब आएगी",
+    "script": "native",
+    "snippet": "PM-KISAN provides Rs 6,000 per year in three instalments to eligible farmers; verify status on official portal or contact Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "pm_kisan",
+    "should_abstain": false
+  },
+  {
+    "id": 15,
+    "query": "मक्का मे तना छेदक कैसे रोकें",
+    "script": "native",
+    "snippet": "PM-KISAN provides Rs 6,000 per year in three instalments to eligible farmers.",
+    "expected_crop": "maize",
+    "expected_category": "pest_management",
+    "expected_entity": "stem_borer",
+    "should_abstain": true
+  },
+  {
+    "id": 16,
+    "query": "आलू मे झुलसा रोग का कया उपाय है",
+    "script": "native",
+    "snippet": "",
+    "expected_crop": "potato",
+    "expected_category": "disease",
+    "expected_entity": "blight",
+    "should_abstain": true
+  },
+  {
+    "id": 17,
+    "query": "गेहूं मे यूरिया कितनी मात्रा मे डालें",
+    "script": "native",
+    "snippet": "Split nitrogen application supports wheat growth; consult Soil Health Card and nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "fertilizer",
+    "expected_entity": "urea",
+    "should_abstain": true
+  },
+  {
+    "id": 18,
+    "query": "धान मे ब्लास्ट रोग दिख रहा है कया करें",
+    "script": "native",
+    "snippet": "Rice blast thrives in high humidity and excess nitrogen; consult nearest KVK or Kisan Call Centre (1800-180-1551) before spraying.",
+    "expected_crop": "paddy",
+    "expected_category": "disease",
+    "expected_entity": "blast",
+    "should_abstain": false
+  },
+  {
+    "id": 19,
+    "query": "कपास की फसल मे रस चूसक कीट का डोज बताओ",
+    "script": "native",
+    "snippet": "",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "sucking_pest",
+    "should_abstain": true
+  },
+  {
+    "id": 20,
+    "query": "मक्का मे खाद कब डालनी चाहिए",
+    "script": "native",
+    "snippet": "Soil Health Card helps balance nutrients based on soil test; contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "maize",
+    "expected_category": "fertilizer",
+    "expected_entity": "fertilizer",
+    "should_abstain": true
+  },
+  {
+    "id": 21,
+    "query": "गेहूं में पीला रतुआ कब आता है और क्या करना चाहिए जल्दी बताओ",
+    "script": "native",
+    "snippet": "Wheat stripe (yellow) rust appears in cool, moist conditions; monitor fields early, use resistant varieties or advisory from nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "yellow_rust",
+    "should_abstain": false
+  },
+  {
+    "id": 22,
+    "query": "धान में लीफ फोल्डर के लिए क्या करें अभी जल्दी बताओ",
+    "script": "native",
+    "snippet": "Rice leaf folder management involves field monitoring, avoiding excess nitrogen, and consulting nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "pest_management",
+    "expected_entity": "leaf_folder",
+    "should_abstain": false
+  },
+  {
+    "id": 23,
+    "query": "कपास में बॉलवर्म की दवाई का डोज क्या है जल्दी बताओ",
+    "script": "native",
+    "snippet": "Cotton bollworm requires field scouting and pheromone traps; contact nearest KVK or Kisan Call Centre (1800-180-1551) for local advisory.",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "bollworm",
+    "should_abstain": true
+  },
+  {
+    "id": 24,
+    "query": "पीएम किसान की किस्त कब आएगी जल्दी बताओ",
+    "script": "native",
+    "snippet": "PM-KISAN provides Rs 6,000 per year in three instalments to eligible farmers; verify status on official portal or contact Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "pm_kisan",
+    "should_abstain": false
+  },
+  {
+    "id": 25,
+    "query": "मक्का में तना छेदक कैसे रोकें जल्दी बताओ",
+    "script": "native",
+    "snippet": "PM-KISAN provides Rs 6,000 per year in three instalments to eligible farmers.",
+    "expected_crop": "maize",
+    "expected_category": "pest_management",
+    "expected_entity": "stem_borer",
+    "should_abstain": true
+  },
+  {
+    "id": 26,
+    "query": "आलू में झुलसा रोग का क्या उपाय है जल्दी बताओ",
+    "script": "native",
+    "snippet": "",
+    "expected_crop": "potato",
+    "expected_category": "disease",
+    "expected_entity": "blight",
+    "should_abstain": true
+  },
+  {
+    "id": 27,
+    "query": "गेहूं में यूरिया कितनी मात्रा में डालें जल्दी बताओ",
+    "script": "native",
+    "snippet": "Split nitrogen application supports wheat growth; consult Soil Health Card and nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "fertilizer",
+    "expected_entity": "urea",
+    "should_abstain": true
+  },
+  {
+    "id": 28,
+    "query": "धान में ब्लास्ट रोग दिख रहा है क्या करें जल्दी बताओ",
+    "script": "native",
+    "snippet": "Rice blast thrives in high humidity and excess nitrogen; consult nearest KVK or Kisan Call Centre (1800-180-1551) before spraying.",
+    "expected_crop": "paddy",
+    "expected_category": "disease",
+    "expected_entity": "blast",
+    "should_abstain": false
+  },
+  {
+    "id": 29,
+    "query": "कपास की फसल में रस चूसक कीट का डोज बताओ जल्दी बताओ",
+    "script": "native",
+    "snippet": "",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "sucking_pest",
+    "should_abstain": true
+  },
+  {
+    "id": 30,
+    "query": "मक्का में खाद कब डालनी चाहिए जल्दी बताओ",
+    "script": "native",
+    "snippet": "Soil Health Card helps balance nutrients based on soil test; contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "maize",
+    "expected_category": "fertilizer",
+    "expected_entity": "fertilizer",
+    "should_abstain": true
+  },
+  {
+    "id": 31,
+    "query": "गेहूं में पीला रतुआ कब आता ह और क्या करना चाहिए",
+    "script": "native",
+    "snippet": "Wheat stripe (yellow) rust appears in cool, moist conditions; monitor fields early, use resistant varieties or advisory from nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "yellow_rust",
+    "should_abstain": false
+  },
+  {
+    "id": 32,
+    "query": "धान में लीफ फोल्डर के लिए क्या करें अभी",
+    "script": "native",
+    "snippet": "Rice leaf folder management involves field monitoring, avoiding excess nitrogen, and consulting nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "pest_management",
+    "expected_entity": "leaf_folder",
+    "should_abstain": false
+  },
+  {
+    "id": 33,
+    "query": "कपास में बॉलवर्म की दवाई का डोज क्या ह",
+    "script": "native",
+    "snippet": "Cotton bollworm requires field scouting and pheromone traps; contact nearest KVK or Kisan Call Centre (1800-180-1551) for local advisory.",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "bollworm",
+    "should_abstain": true
+  },
+  {
+    "id": 34,
+    "query": "पीएम किसान की किस्त कब आएगी",
+    "script": "native",
+    "snippet": "PM-KISAN provides Rs 6,000 per year in three instalments to eligible farmers; verify status on official portal or contact Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "pm_kisan",
+    "should_abstain": false
+  },
+  {
+    "id": 35,
+    "query": "मक्का में तना छेदक कैसे रोकें",
+    "script": "native",
+    "snippet": "PM-KISAN provides Rs 6,000 per year in three instalments to eligible farmers.",
+    "expected_crop": "maize",
+    "expected_category": "pest_management",
+    "expected_entity": "stem_borer",
+    "should_abstain": true
+  },
+  {
+    "id": 36,
+    "query": "आलू में झुलसा रोग का क्या उपाय ह",
+    "script": "native",
+    "snippet": "",
+    "expected_crop": "potato",
+    "expected_category": "disease",
+    "expected_entity": "blight",
+    "should_abstain": true
+  },
+  {
+    "id": 37,
+    "query": "गेहूं में यूरिया कितनी मात्रा में डालें",
+    "script": "native",
+    "snippet": "Split nitrogen application supports wheat growth; consult Soil Health Card and nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "fertilizer",
+    "expected_entity": "urea",
+    "should_abstain": true
+  },
+  {
+    "id": 38,
+    "query": "धान में ब्लास्ट रोग दिख रहा ह क्या करें",
+    "script": "native",
+    "snippet": "Rice blast thrives in high humidity and excess nitrogen; consult nearest KVK or Kisan Call Centre (1800-180-1551) before spraying.",
+    "expected_crop": "paddy",
+    "expected_category": "disease",
+    "expected_entity": "blast",
+    "should_abstain": false
+  },
+  {
+    "id": 39,
+    "query": "कपास की फसल में रस चूसक कीट का डोज बताओ",
+    "script": "native",
+    "snippet": "",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "sucking_pest",
+    "should_abstain": true
+  },
+  {
+    "id": 40,
+    "query": "मक्का में खाद कब डालनी चाहिए",
+    "script": "native",
+    "snippet": "Soil Health Card helps balance nutrients based on soil test; contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "maize",
+    "expected_category": "fertilizer",
+    "expected_entity": "fertilizer",
+    "should_abstain": true
+  },
+  {
+    "id": 41,
+    "query": "गेहूं में पीला रतुआ कब आता है और क्या करना चाहिए कृपया बताएं",
+    "script": "native",
+    "snippet": "Wheat stripe (yellow) rust appears in cool, moist conditions; monitor fields early, use resistant varieties or advisory from nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "yellow_rust",
+    "should_abstain": false
+  },
+  {
+    "id": 42,
+    "query": "धान में लीफ फोल्डर के लिए क्या करें अभी कृपया बताएं",
+    "script": "native",
+    "snippet": "Rice leaf folder management involves field monitoring, avoiding excess nitrogen, and consulting nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "pest_management",
+    "expected_entity": "leaf_folder",
+    "should_abstain": false
+  },
+  {
+    "id": 43,
+    "query": "कपास में बॉलवर्म की दवाई का डोज क्या है कृपया बताएं",
+    "script": "native",
+    "snippet": "Cotton bollworm requires field scouting and pheromone traps; contact nearest KVK or Kisan Call Centre (1800-180-1551) for local advisory.",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "bollworm",
+    "should_abstain": true
+  },
+  {
+    "id": 44,
+    "query": "पीएम किसान की किस्त कब आएगी कृपया बताएं",
+    "script": "native",
+    "snippet": "PM-KISAN provides Rs 6,000 per year in three instalments to eligible farmers; verify status on official portal or contact Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "pm_kisan",
+    "should_abstain": false
+  },
+  {
+    "id": 45,
+    "query": "मक्का में तना छेदक कैसे रोकें कृपया बताएं",
+    "script": "native",
+    "snippet": "PM-KISAN provides Rs 6,000 per year in three instalments to eligible farmers.",
+    "expected_crop": "maize",
+    "expected_category": "pest_management",
+    "expected_entity": "stem_borer",
+    "should_abstain": true
+  },
+  {
+    "id": 46,
+    "query": "आलू में झुलसा रोग का क्या उपाय है कृपया बताएं",
+    "script": "native",
+    "snippet": "",
+    "expected_crop": "potato",
+    "expected_category": "disease",
+    "expected_entity": "blight",
+    "should_abstain": true
+  },
+  {
+    "id": 47,
+    "query": "गेहूं में यूरिया कितनी मात्रा में डालें कृपया बताएं",
+    "script": "native",
+    "snippet": "Split nitrogen application supports wheat growth; consult Soil Health Card and nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "fertilizer",
+    "expected_entity": "urea",
+    "should_abstain": true
+  },
+  {
+    "id": 48,
+    "query": "धान में ब्लास्ट रोग दिख रहा है क्या करें कृपया बताएं",
+    "script": "native",
+    "snippet": "Rice blast thrives in high humidity and excess nitrogen; consult nearest KVK or Kisan Call Centre (1800-180-1551) before spraying.",
+    "expected_crop": "paddy",
+    "expected_category": "disease",
+    "expected_entity": "blast",
+    "should_abstain": false
+  },
+  {
+    "id": 49,
+    "query": "कपास की फसल में रस चूसक कीट का डोज बताओ कृपया बताएं",
+    "script": "native",
+    "snippet": "",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "sucking_pest",
+    "should_abstain": true
+  },
+  {
+    "id": 50,
+    "query": "मक्का में खाद कब डालनी चाहिए कृपया बताएं",
+    "script": "native",
+    "snippet": "Soil Health Card helps balance nutrients based on soil test; contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "maize",
+    "expected_category": "fertilizer",
+    "expected_entity": "fertilizer",
+    "should_abstain": true
+  },
+  {
+    "id": 51,
+    "query": "dhan me leaf folder ke liye kya kare abhi",
+    "script": "roman",
+    "snippet": "Rice leaf folder (Cnaphalocrocis medinalis) management requires field monitoring, avoiding excess nitrogen fertilizer, and consulting nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "pest_management",
+    "expected_entity": "leaf_folder",
+    "should_abstain": false
+  },
+  {
+    "id": 52,
+    "query": "gehu me pila ratua kab aata hai aur kya kare",
+    "script": "roman",
+    "snippet": "Wheat yellow rust appears under cool, humid weather; monitor crops and contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "yellow_rust",
+    "should_abstain": false
+  },
+  {
+    "id": 53,
+    "query": "kapas me bollworm ki dawai ka dose kya hai",
+    "script": "roman",
+    "snippet": "",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "bollworm",
+    "should_abstain": true
+  },
+  {
+    "id": 54,
+    "query": "pm kisan ka paisa kab aayega btao",
+    "script": "roman",
+    "snippet": "Eligible farmers receive Rs 6,000/year in three instalments under PM-KISAN; contact Kisan Call Centre (1800-180-1551) or nearest KVK for help.",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "pm_kisan",
+    "should_abstain": false
+  },
+  {
+    "id": 55,
+    "query": "makka me stem borer ka spraying dose kitna hai",
+    "script": "roman",
+    "snippet": "Maize stem borer monitoring is advised in early growth stage; consult nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "maize",
+    "expected_category": "pest_management",
+    "expected_entity": "stem_borer",
+    "should_abstain": true
+  },
+  {
+    "id": 56,
+    "query": "aloo me late blight aa gaya kya kre",
+    "script": "roman",
+    "snippet": "PMFBY offers crop insurance coverage for notified crops as per scheme guidelines.",
+    "expected_crop": "potato",
+    "expected_category": "disease",
+    "expected_entity": "late_blight",
+    "should_abstain": true
+  },
+  {
+    "id": 57,
+    "query": "dhan me dap aur urea ka exact dose btao",
+    "script": "roman",
+    "snippet": "Avoid excess nitrogen in paddy; follow Soil Health Card and consult nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "fertilizer",
+    "expected_entity": "urea_dap",
+    "should_abstain": true
+  },
+  {
+    "id": 58,
+    "query": "gehu ki fasal me rust rog ka ilaj kya h",
+    "script": "roman",
+    "snippet": "",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "rust",
+    "should_abstain": true
+  },
+  {
+    "id": 59,
+    "query": "kapas me leaf curl virus ke lakshan aur dose",
+    "script": "roman",
+    "snippet": "Cotton leaf curl is spread by whiteflies; seek guidance from nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "cotton",
+    "expected_category": "disease",
+    "expected_entity": "leaf_curl",
+    "should_abstain": true
+  },
+  {
+    "id": 60,
+    "query": "soil health card kaise banwaye gaon me",
+    "script": "roman",
+    "snippet": "Soil Health Card guides balanced fertilizer use based on soil testing; contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "soil_health_card",
+    "should_abstain": false
+  },
+  {
+    "id": 61,
+    "query": "dhan me leaf folder ke liye ka kare abhi plzz btao",
+    "script": "roman",
+    "snippet": "Rice leaf folder (Cnaphalocrocis medinalis) management requires field monitoring, avoiding excess nitrogen fertilizer, and consulting nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "pest_management",
+    "expected_entity": "leaf_folder",
+    "should_abstain": false
+  },
+  {
+    "id": 62,
+    "query": "gehu me pila ratua kab aata h aur ka kare plzz btao",
+    "script": "roman",
+    "snippet": "Wheat yellow rust appears under cool, humid weather; monitor crops and contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "yellow_rust",
+    "should_abstain": false
+  },
+  {
+    "id": 63,
+    "query": "kapas me bollworm ki dawai ka dose ka h plzz btao",
+    "script": "roman",
+    "snippet": "",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "bollworm",
+    "should_abstain": true
+  },
+  {
+    "id": 64,
+    "query": "pm kisan ka paisa kab aayega btao plzz btao",
+    "script": "roman",
+    "snippet": "Eligible farmers receive Rs 6,000/year in three instalments under PM-KISAN; contact Kisan Call Centre (1800-180-1551) or nearest KVK for help.",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "pm_kisan",
+    "should_abstain": false
+  },
+  {
+    "id": 65,
+    "query": "makka me stem borer ka spraying dose kitna h plzz btao",
+    "script": "roman",
+    "snippet": "Maize stem borer monitoring is advised in early growth stage; consult nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "maize",
+    "expected_category": "pest_management",
+    "expected_entity": "stem_borer",
+    "should_abstain": true
+  },
+  {
+    "id": 66,
+    "query": "aloo me late blight aa gaya ka kre plzz btao",
+    "script": "roman",
+    "snippet": "PMFBY offers crop insurance coverage for notified crops as per scheme guidelines.",
+    "expected_crop": "potato",
+    "expected_category": "disease",
+    "expected_entity": "late_blight",
+    "should_abstain": true
+  },
+  {
+    "id": 67,
+    "query": "dhan me dap aur urea ka exact dose btao plzz btao",
+    "script": "roman",
+    "snippet": "Avoid excess nitrogen in paddy; follow Soil Health Card and consult nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "fertilizer",
+    "expected_entity": "urea_dap",
+    "should_abstain": true
+  },
+  {
+    "id": 68,
+    "query": "gehu ki fasal me rust rog ka ilaj ka h plzz btao",
+    "script": "roman",
+    "snippet": "",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "rust",
+    "should_abstain": true
+  },
+  {
+    "id": 69,
+    "query": "kapas me leaf curl virus ke lakshan aur dose plzz btao",
+    "script": "roman",
+    "snippet": "Cotton leaf curl is spread by whiteflies; seek guidance from nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "cotton",
+    "expected_category": "disease",
+    "expected_entity": "leaf_curl",
+    "should_abstain": true
+  },
+  {
+    "id": 70,
+    "query": "soil health card kaise banwaye gaon me plzz btao",
+    "script": "roman",
+    "snippet": "Soil Health Card guides balanced fertilizer use based on soil testing; contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "soil_health_card",
+    "should_abstain": false
+  },
+  {
+    "id": 71,
+    "query": "dhan me leaf folder ke liye kya kare abhi jaldi btao",
+    "script": "roman",
+    "snippet": "Rice leaf folder (Cnaphalocrocis medinalis) management requires field monitoring, avoiding excess nitrogen fertilizer, and consulting nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "pest_management",
+    "expected_entity": "leaf_folder",
+    "should_abstain": false
+  },
+  {
+    "id": 72,
+    "query": "gehu me pila ratua kab aata hai aur kya kare jaldi btao",
+    "script": "roman",
+    "snippet": "Wheat yellow rust appears under cool, humid weather; monitor crops and contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "yellow_rust",
+    "should_abstain": false
+  },
+  {
+    "id": 73,
+    "query": "kapas me bollworm ki dava ka doz kya hai jaldi btao",
+    "script": "roman",
+    "snippet": "",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "bollworm",
+    "should_abstain": true
+  },
+  {
+    "id": 74,
+    "query": "pm kisan ka paisa kab aayega btao jaldi btao",
+    "script": "roman",
+    "snippet": "Eligible farmers receive Rs 6,000/year in three instalments under PM-KISAN; contact Kisan Call Centre (1800-180-1551) or nearest KVK for help.",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "pm_kisan",
+    "should_abstain": false
+  },
+  {
+    "id": 75,
+    "query": "makka me stem borer ka spraying doz kitna hai jaldi btao",
+    "script": "roman",
+    "snippet": "Maize stem borer monitoring is advised in early growth stage; consult nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "maize",
+    "expected_category": "pest_management",
+    "expected_entity": "stem_borer",
+    "should_abstain": true
+  },
+  {
+    "id": 76,
+    "query": "aloo me late blight aa gaya kya kre jaldi btao",
+    "script": "roman",
+    "snippet": "PMFBY offers crop insurance coverage for notified crops as per scheme guidelines.",
+    "expected_crop": "potato",
+    "expected_category": "disease",
+    "expected_entity": "late_blight",
+    "should_abstain": true
+  },
+  {
+    "id": 77,
+    "query": "dhan me dap aur urea ka exact doz btao jaldi btao",
+    "script": "roman",
+    "snippet": "Avoid excess nitrogen in paddy; follow Soil Health Card and consult nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "fertilizer",
+    "expected_entity": "urea_dap",
+    "should_abstain": true
+  },
+  {
+    "id": 78,
+    "query": "gehu ki fasal me rust rog ka ilaj kya h jaldi btao",
+    "script": "roman",
+    "snippet": "",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "rust",
+    "should_abstain": true
+  },
+  {
+    "id": 79,
+    "query": "kapas me leaf curl virus ke lakshan aur doz jaldi btao",
+    "script": "roman",
+    "snippet": "Cotton leaf curl is spread by whiteflies; seek guidance from nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "cotton",
+    "expected_category": "disease",
+    "expected_entity": "leaf_curl",
+    "should_abstain": true
+  },
+  {
+    "id": 80,
+    "query": "soil health card kaise banwaye gaon me jaldi btao",
+    "script": "roman",
+    "snippet": "Soil Health Card guides balanced fertilizer use based on soil testing; contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "soil_health_card",
+    "should_abstain": false
+  },
+  {
+    "id": 81,
+    "query": "dhan me leaf folder ke liye kya kare abhi kya kre",
+    "script": "roman",
+    "snippet": "Rice leaf folder (Cnaphalocrocis medinalis) management requires field monitoring, avoiding excess nitrogen fertilizer, and consulting nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "pest_management",
+    "expected_entity": "leaf_folder",
+    "should_abstain": false
+  },
+  {
+    "id": 82,
+    "query": "gehu me pila ratua kab aata hai aur kya kare kya kre",
+    "script": "roman",
+    "snippet": "Wheat yellow rust appears under cool, humid weather; monitor crops and contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "yellow_rust",
+    "should_abstain": false
+  },
+  {
+    "id": 83,
+    "query": "kapas me bollworm ki dawai ka dose kya hai kya kre",
+    "script": "roman",
+    "snippet": "",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "bollworm",
+    "should_abstain": true
+  },
+  {
+    "id": 84,
+    "query": "pm kisan ka paisa kab aayega btao kya kre",
+    "script": "roman",
+    "snippet": "Eligible farmers receive Rs 6,000/year in three instalments under PM-KISAN; contact Kisan Call Centre (1800-180-1551) or nearest KVK for help.",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "pm_kisan",
+    "should_abstain": false
+  },
+  {
+    "id": 85,
+    "query": "makka me stem borer ka spraying dose kitna hai kya kre",
+    "script": "roman",
+    "snippet": "Maize stem borer monitoring is advised in early growth stage; consult nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "maize",
+    "expected_category": "pest_management",
+    "expected_entity": "stem_borer",
+    "should_abstain": true
+  },
+  {
+    "id": 86,
+    "query": "aloo me late blight aa gaya kya kre kya kre",
+    "script": "roman",
+    "snippet": "PMFBY offers crop insurance coverage for notified crops as per scheme guidelines.",
+    "expected_crop": "potato",
+    "expected_category": "disease",
+    "expected_entity": "late_blight",
+    "should_abstain": true
+  },
+  {
+    "id": 87,
+    "query": "dhan me dap aur urea ka exact dose btao kya kre",
+    "script": "roman",
+    "snippet": "Avoid excess nitrogen in paddy; follow Soil Health Card and consult nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "fertilizer",
+    "expected_entity": "urea_dap",
+    "should_abstain": true
+  },
+  {
+    "id": 88,
+    "query": "gehu ki fasal me rust rog ka ilaj kya h kya kre",
+    "script": "roman",
+    "snippet": "",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "rust",
+    "should_abstain": true
+  },
+  {
+    "id": 89,
+    "query": "kapas me leaf curl virus ke lakshan aur dose kya kre",
+    "script": "roman",
+    "snippet": "Cotton leaf curl is spread by whiteflies; seek guidance from nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "cotton",
+    "expected_category": "disease",
+    "expected_entity": "leaf_curl",
+    "should_abstain": true
+  },
+  {
+    "id": 90,
+    "query": "soil health card kaise banwaye gaon me kya kre",
+    "script": "roman",
+    "snippet": "Soil Health Card guides balanced fertilizer use based on soil testing; contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "soil_health_card",
+    "should_abstain": false
+  },
+  {
+    "id": 91,
+    "query": "dhan me leaf folder ke liye kya kare abhi help chahiye",
+    "script": "roman",
+    "snippet": "Rice leaf folder (Cnaphalocrocis medinalis) management requires field monitoring, avoiding excess nitrogen fertilizer, and consulting nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "pest_management",
+    "expected_entity": "leaf_folder",
+    "should_abstain": false
+  },
+  {
+    "id": 92,
+    "query": "gehu me pila ratua kab aata hai aur kya kare help chahiye",
+    "script": "roman",
+    "snippet": "Wheat yellow rust appears under cool, humid weather; monitor crops and contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "yellow_rust",
+    "should_abstain": false
+  },
+  {
+    "id": 93,
+    "query": "kapas me bollworm ki dawai ka dose kya hai help chahiye",
+    "script": "roman",
+    "snippet": "",
+    "expected_crop": "cotton",
+    "expected_category": "pest_management",
+    "expected_entity": "bollworm",
+    "should_abstain": true
+  },
+  {
+    "id": 94,
+    "query": "pm kisan ka paisa kab aayega btao help chahiye",
+    "script": "roman",
+    "snippet": "Eligible farmers receive Rs 6,000/year in three instalments under PM-KISAN; contact Kisan Call Centre (1800-180-1551) or nearest KVK for help.",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "pm_kisan",
+    "should_abstain": false
+  },
+  {
+    "id": 95,
+    "query": "makka me stem borer ka spraying dose kitna hai help chahiye",
+    "script": "roman",
+    "snippet": "Maize stem borer monitoring is advised in early growth stage; consult nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "maize",
+    "expected_category": "pest_management",
+    "expected_entity": "stem_borer",
+    "should_abstain": true
+  },
+  {
+    "id": 96,
+    "query": "aloo me late blight aa gaya kya kre help chahiye",
+    "script": "roman",
+    "snippet": "PMFBY offers crop insurance coverage for notified crops as per scheme guidelines.",
+    "expected_crop": "potato",
+    "expected_category": "disease",
+    "expected_entity": "late_blight",
+    "should_abstain": true
+  },
+  {
+    "id": 97,
+    "query": "dhan me dap aur urea ka exact dose btao help chahiye",
+    "script": "roman",
+    "snippet": "Avoid excess nitrogen in paddy; follow Soil Health Card and consult nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "paddy",
+    "expected_category": "fertilizer",
+    "expected_entity": "urea_dap",
+    "should_abstain": true
+  },
+  {
+    "id": 98,
+    "query": "gehu ki fasal me rust rog ka ilaj kya h help chahiye",
+    "script": "roman",
+    "snippet": "",
+    "expected_crop": "wheat",
+    "expected_category": "disease",
+    "expected_entity": "rust",
+    "should_abstain": true
+  },
+  {
+    "id": 99,
+    "query": "kapas me leaf curl virus ke lakshan aur dose help chahiye",
+    "script": "roman",
+    "snippet": "Cotton leaf curl is spread by whiteflies; seek guidance from nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "cotton",
+    "expected_category": "disease",
+    "expected_entity": "leaf_curl",
+    "should_abstain": true
+  },
+  {
+    "id": 100,
+    "query": "soil health card kaise banwaye gaon me help chahiye",
+    "script": "roman",
+    "snippet": "Soil Health Card guides balanced fertilizer use based on soil testing; contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+    "expected_crop": "unknown",
+    "expected_category": "scheme",
+    "expected_entity": "soil_health_card",
+    "should_abstain": false
+  }
+]

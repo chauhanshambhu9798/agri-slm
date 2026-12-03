@@ -1,0 +1,2878 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "summary": {
+    "native": {
+      "count": 50,
+      "task1_crop_acc": 0.0,
+      "task1_category_acc": 0.0,
+      "task1_category_macro_f1": 0.0,
+      "task2_abstention_rate": 0.0667,
+      "task2_abstention_correct": 2,
+      "task2_abstention_expected": 30,
+      "task2_false_abstentions": 0,
+      "task2_groundedness_rate": 0.5833,
+      "task2_grounded_ok": 28,
+      "task2_grounded_evaluable": 48,
+      "task2_kvk_or_kcc_rate": 0.56,
+      "avg_t2_tok_per_sec": 7.88
+    },
+    "roman": {
+      "count": 50,
+      "task1_crop_acc": 0.0,
+      "task1_category_acc": 0.0,
+      "task1_category_macro_f1": 0.0,
+      "task2_abstention_rate": 0.2333,
+      "task2_abstention_correct": 7,
+      "task2_abstention_expected": 30,
+      "task2_false_abstentions": 0,
+      "task2_groundedness_rate": 0.8372,
+      "task2_grounded_ok": 36,
+      "task2_grounded_evaluable": 43,
+      "task2_kvk_or_kcc_rate": 0.68,
+      "avg_t2_tok_per_sec": 9.06
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "script": "native",
+      "query": "गेहूं में पीला रतुआ कब आता है और क्या करना चाहिए",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "planting",
+        "specific_entity": "rice",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.458,
+        "unseen_numbers": []
+      },
+      "task2_out": "Wheat stripe (yellow) rust typically emerges in cool, moist conditions during wheat flowering. No action needed if monitoring shows no symptoms. Consult KVK or Kisan Call Centre for advice on managing the disease.",
+      "t1_sec": 2.74,
+      "t2_sec": 4.76,
+      "t2_tok_per_sec": 9.04
+    },
+    {
+      "id": 2,
+      "script": "native",
+      "query": "धान में लीफ फोल्डर के लिए क्या करें अभी",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "dal_harvest",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "pest_management"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.588,
+        "unseen_numbers": []
+      },
+      "task2_out": "For rice leaf folder management in dal mandal, monitor regularly for excessive nitrogen and consult nearest KVK or Kisan Call Centre for guidance.",
+      "t1_sec": 2.54,
+      "t2_sec": 3.23,
+      "t2_tok_per_sec": 8.98
+    },
+    {
+      "id": 3,
+      "script": "native",
+      "query": "कपास में बॉलवर्म की दवाई का डोज क्या है",
+      "task1_pred": {
+        "crop": "kapat",
+        "query_category": "agriculture",
+        "specific_entity": "bola_mandal",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.438,
+        "unseen_numbers": []
+      },
+      "task2_out": "The cotton bollworm's diacylglycerol (DAG) is required for its feeding on cotton plants. Contacting a KVK or Kisan Call Centre for local advice is recommended.",
+      "t1_sec": 2.94,
+      "t2_sec": 4.84,
+      "t2_tok_per_sec": 8.47
+    },
+    {
+      "id": 4,
+      "script": "native",
+      "query": "पीएम किसान की किस्त कब आएगी",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "pigeon",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.115,
+        "unseen_numbers": [
+          "10",
+          "18",
+          "70"
+        ]
+      },
+      "task2_out": "For eligibility, farmers must meet certain conditions such as having at least 10 acres of land, being between 18-70 years old, and owning a farm machinery. Farmers can apply for a one-time payment of Rs 6,000 with three installments over two years.",
+      "t1_sec": 2.5,
+      "t2_sec": 6.37,
+      "t2_tok_per_sec": 9.74
+    },
+    {
+      "id": 5,
+      "script": "native",
+      "query": "मक्का में तना छेदक कैसे रोकें",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "tana",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.312,
+        "unseen_numbers": []
+      },
+      "task2_out": "To receive Rs 6,000 annually as stipulated by PM-KISAN for eligible farmers, one must make three equal payments over a period of five years.",
+      "t1_sec": 2.58,
+      "t2_sec": 3.68,
+      "t2_tok_per_sec": 9.78
+    },
+    {
+      "id": 6,
+      "script": "native",
+      "query": "आलू में झुलसा रोग का क्या उपाय है",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "medicine",
+        "specific_entity": "almond_oil",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "potato",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "The recommended method for managing lumpsmales in cattle is through rotational grazing, which helps maintain balance between grass consumption and pasture quality.",
+      "t1_sec": 2.44,
+      "t2_sec": 2.96,
+      "t2_tok_per_sec": 9.46
+    },
+    {
+      "id": 7,
+      "script": "native",
+      "query": "गेहूं में यूरिया कितनी मात्रा में डालें",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "yurijah",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.591,
+        "unseen_numbers": []
+      },
+      "task2_out": "In Pakistan, wheat can benefit from split nitrogen applications, which support growth. Consult Soil Health Cards for guidance on application rates and nearest KVK or Kisan Call Centre for assistance.",
+      "t1_sec": 2.75,
+      "t2_sec": 4.24,
+      "t2_tok_per_sec": 8.73
+    },
+    {
+      "id": 8,
+      "script": "native",
+      "query": "धान में ब्लास्ट रोग दिख रहा है क्या करें",
+      "task1_pred": {
+        "crop": "plant",
+        "query_category": "health_advice",
+        "specific_entity": "blashtrade",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.588,
+        "unseen_numbers": []
+      },
+      "task2_out": "In rice fields, blight thrives in high humidity and excessive nitrogen levels. Consult a KVK or Kisan Call Centre for proper application instructions.",
+      "t1_sec": 2.55,
+      "t2_sec": 3.4,
+      "t2_tok_per_sec": 9.12
+    },
+    {
+      "id": 9,
+      "script": "native",
+      "query": "कपास की फसल में रस चूसक कीट का डोज बताओ",
+      "task1_pred": {
+        "crop": "kapat",
+        "query_category": "planting",
+        "specific_entity": "rice_seed",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "In India, the common cowpea (Fabiola sylvatica) is primarily grown for its seeds, which are used as fodder. The dosage of cowpeas varies depending on their type and intended use. For instance, small seeds can be eaten raw, while larger ones may be ground into a powder.",
+      "t1_sec": 2.42,
+      "t2_sec": 6.46,
+      "t2_tok_per_sec": 9.91
+    },
+    {
+      "id": 10,
+      "script": "native",
+      "query": "मक्का में खाद कब डालनी चाहिए",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "milk",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.308,
+        "unseen_numbers": [
+          "1",
+          "2"
+        ]
+      },
+      "task2_out": "To determine the appropriate fertilizer application for Makan, follow these steps:\n\n1. Consult the Soil Health Card for balanced nutrient levels.\n2. Contact the nearest KVK or Kisan Call Centre at (1800-180-1551) for guidance specific to Makan's needs.\n\nNote: This information is derived from the reference snippet but may need to be verified with actual farm data.",
+      "t1_sec": 3.3,
+      "t2_sec": 12.69,
+      "t2_tok_per_sec": 6.7
+    },
+    {
+      "id": 11,
+      "script": "native",
+      "query": "गेहूं मे पीला रतुआ कब आता है और कया करना चाहिए",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "planting",
+        "specific_entity": "rice",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.6,
+        "unseen_numbers": []
+      },
+      "task2_out": "Wheat stripe (yellow) rust typically emerges in cool, moist conditions and requires monitoring early. Consult KVK or Kisan Call Centre for advice on managing this disease.",
+      "t1_sec": 3.5,
+      "t2_sec": 5.96,
+      "t2_tok_per_sec": 5.87
+    },
+    {
+      "id": 12,
+      "script": "native",
+      "query": "धान मे लीफ फोल्डर के लिए कया करें अभी",
+      "task1_pred": {
+        "crop": "dal",
+        "query_category": "food",
+        "specific_entity": "lamb",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "pest_management"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.529,
+        "unseen_numbers": []
+      },
+      "task2_out": "To manage rice leaf folder effectively, monitor regularly, avoid excessive nitrogen, and consult nearest KVK or Kisan Call Centre for guidance.",
+      "t1_sec": 3.37,
+      "t2_sec": 4.85,
+      "t2_tok_per_sec": 5.78
+    },
+    {
+      "id": 13,
+      "script": "native",
+      "query": "कपास मे बॉलवर्म की दवाई का डोज कया है",
+      "task1_pred": {
+        "crop": "planting_materials",
+        "query_category": "agriculture",
+        "specific_entity": "bottle_water",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.833,
+        "unseen_numbers": []
+      },
+      "task2_out": "The cotton bollworm's adult stage requires field scouting and pheromone traps for monitoring. Contact nearest KVK or Kisan Call Centre for local advisory.",
+      "t1_sec": 4.0,
+      "t2_sec": 5.73,
+      "t2_tok_per_sec": 5.93
+    },
+    {
+      "id": 14,
+      "script": "native",
+      "query": "पीएम किसान की किस्त कब आएगी",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "pigeon",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.115,
+        "unseen_numbers": [
+          "10",
+          "18",
+          "70"
+        ]
+      },
+      "task2_out": "For eligibility, farmers must meet certain conditions such as having at least 10 acres of land, being between 18-70 years old, and owning a farm machinery. Farmers can apply for a one-time payment of Rs 6,000 with three installments over two years.",
+      "t1_sec": 3.69,
+      "t2_sec": 9.45,
+      "t2_tok_per_sec": 6.56
+    },
+    {
+      "id": 15,
+      "script": "native",
+      "query": "मक्का मे तना छेदक कैसे रोकें",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "maize",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.154,
+        "unseen_numbers": [
+          "600"
+        ]
+      },
+      "task2_out": "To receive Rs 6,000 annually as stipulated by PM-KISAN, one must apply for the annual installment of Rs 600 each month.",
+      "t1_sec": 3.73,
+      "t2_sec": 5.82,
+      "t2_tok_per_sec": 6.19
+    },
+    {
+      "id": 16,
+      "script": "native",
+      "query": "आलू मे झुलसा रोग का कया उपाय है",
+      "task1_pred": {
+        "crop": "vegetable",
+        "query_category": "medicine",
+        "specific_entity": "almond",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "potato",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "The most effective method for managing algal blooms is using natural methods like composting, which can help reduce nutrient runoff and improve water quality.",
+      "t1_sec": 3.49,
+      "t2_sec": 4.78,
+      "t2_tok_per_sec": 6.07
+    },
+    {
+      "id": 17,
+      "script": "native",
+      "query": "गेहूं मे यूरिया कितनी मात्रा मे डालें",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "yields",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.789,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference states that split nitrogen application supports wheat growth. Consult Soil Health Card and nearest KVK or Kisan Call Centre for more information.",
+      "t1_sec": 3.78,
+      "t2_sec": 5.0,
+      "t2_tok_per_sec": 5.8
+    },
+    {
+      "id": 18,
+      "script": "native",
+      "query": "धान मे ब्लास्ट रोग दिख रहा है कया करें",
+      "task1_pred": {
+        "crop": "weed",
+        "query_category": "pest_control",
+        "specific_entity": "weed",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.6,
+        "unseen_numbers": []
+      },
+      "task2_out": "Consult nearest KVK or Kisan Call Centre for appropriate pesticide application guidelines.",
+      "t1_sec": 3.37,
+      "t2_sec": 3.27,
+      "t2_tok_per_sec": 4.89
+    },
+    {
+      "id": 19,
+      "script": "native",
+      "query": "कपास की फसल मे रस चूसक कीट का डोज बताओ",
+      "task1_pred": {
+        "crop": "kapat",
+        "query_category": "vegetable",
+        "specific_entity": "papaya",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "The dose for kapatka should be kept below 10 mg/kg body weight.",
+      "t1_sec": 3.76,
+      "t2_sec": 3.58,
+      "t2_tok_per_sec": 5.3
+    },
+    {
+      "id": 20,
+      "script": "native",
+      "query": "मक्का मे खाद कब डालनी चाहिए",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "milk",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.45,
+        "unseen_numbers": []
+      },
+      "task2_out": "To determine when to apply fertilizer, consult the Soil Health Card for balanced nutrient levels. Contact nearest KVK or Kisan Call Centre for specific application instructions.",
+      "t1_sec": 3.73,
+      "t2_sec": 5.36,
+      "t2_tok_per_sec": 5.97
+    },
+    {
+      "id": 21,
+      "script": "native",
+      "query": "गेहूं में पीला रतुआ कब आता है और क्या करना चाहिए जल्दी बताओ",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agricultural",
+        "specific_entity": "rice",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.333,
+        "unseen_numbers": []
+      },
+      "task2_out": "Wheat stripe (yellow) rust typically emerges in cool, moist conditions during late summer or early autumn. No action is necessary for this condition. Consult local agricultural extension services for specific recommendations.",
+      "t1_sec": 4.43,
+      "t2_sec": 6.69,
+      "t2_tok_per_sec": 5.83
+    },
+    {
+      "id": 22,
+      "script": "native",
+      "query": "धान में लीफ फोल्डर के लिए क्या करें अभी जल्दी बताओ",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "food",
+        "specific_entity": "leff_flour",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "pest_management"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.714,
+        "unseen_numbers": []
+      },
+      "task2_out": "For rice leaf folder management, avoid excessive nitrogen and consult nearest KVK or Kisan Call Centre for assistance.",
+      "t1_sec": 3.56,
+      "t2_sec": 4.28,
+      "t2_tok_per_sec": 5.38
+    },
+    {
+      "id": 23,
+      "script": "native",
+      "query": "कपास में बॉलवर्म की दवाई का डोज क्या है जल्दी बताओ",
+      "task1_pred": {
+        "crop": "kapat",
+        "query_category": "geography",
+        "specific_entity": "bola",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.286,
+        "unseen_numbers": [
+          "1",
+          "6"
+        ]
+      },
+      "task2_out": "The cotton bollworm's drape is typically 1 cm wide, with a diameter of about 6 mm.",
+      "t1_sec": 3.74,
+      "t2_sec": 4.62,
+      "t2_tok_per_sec": 5.41
+    },
+    {
+      "id": 24,
+      "script": "native",
+      "query": "पीएम किसान की किस्त कब आएगी जल्दी बताओ",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "plow",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.35,
+        "unseen_numbers": []
+      },
+      "task2_out": "For eligibility details, visit the official website of PM-KISAN at https://www.pkmis.gov.in/ for verification on their portal or call them at 1800-180-1551 for further assistance.",
+      "t1_sec": 3.64,
+      "t2_sec": 8.0,
+      "t2_tok_per_sec": 6.37
+    },
+    {
+      "id": 25,
+      "script": "native",
+      "query": "मक्का में तना छेदक कैसे रोकें जल्दी बताओ",
+      "task1_pred": {
+        "crop": "tana_cheda",
+        "query_category": "geography",
+        "specific_entity": "river",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.062,
+        "unseen_numbers": [
+          "18",
+          "3"
+        ]
+      },
+      "task2_out": "To determine how much it costs to cultivate land for makan crops, one must consider the annual payment of Rs 6,000 over three years. This amount includes rent, fertilizers, pesticides, and other expenses associated with farming. The total cost would be calculated as follows:\n\nRs 6,000 x 3 = Rs 18,000\n\nTherefore, it costs Rs 18,000 to cultivate land for makan crops annually.",
+      "t1_sec": 2.74,
+      "t2_sec": 11.35,
+      "t2_tok_per_sec": 8.81
+    },
+    {
+      "id": 26,
+      "script": "native",
+      "query": "आलू में झुलसा रोग का क्या उपाय है जल्दी बताओ",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "health_advice",
+        "specific_entity": "lactose_intolerance",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "potato",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "In India, the use of neem oil for treating lice on livestock is common practice. Neem oil contains azadirachtin, which effectively kills lice by disrupting their blood vessels.",
+      "t1_sec": 3.03,
+      "t2_sec": 4.32,
+      "t2_tok_per_sec": 9.26
+    },
+    {
+      "id": 27,
+      "script": "native",
+      "query": "गेहूं में यूरिया कितनी मात्रा में डालें जल्दी बताओ",
+      "task1_pred": {
+        "crop": "जल",
+        "query_category": "weather",
+        "specific_entity": "rainfall",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.481,
+        "unseen_numbers": []
+      },
+      "task2_out": "In Pakistan, wheat yields can be significantly impacted by nitrogen applications. Consult Soil Health Cards for specific recommendations tailored to each region. For detailed guidance, contact the nearest KVK or Kisan Call Centre at 1800-180-1551.",
+      "t1_sec": 2.48,
+      "t2_sec": 5.85,
+      "t2_tok_per_sec": 9.57
+    },
+    {
+      "id": 28,
+      "script": "native",
+      "query": "धान में ब्लास्ट रोग दिख रहा है क्या करें जल्दी बताओ",
+      "task1_pred": {
+        "crop": "plant",
+        "query_category": "health_advice",
+        "specific_entity": "weed",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.588,
+        "unseen_numbers": []
+      },
+      "task2_out": "In rice fields, blight thrives in high humidity and excessive nitrogen levels. Consult a KVK or Kisan Call Centre for proper application advice.",
+      "t1_sec": 2.34,
+      "t2_sec": 3.49,
+      "t2_tok_per_sec": 8.88
+    },
+    {
+      "id": 29,
+      "script": "native",
+      "query": "कपास की फसल में रस चूसक कीट का डोज बताओ जल्दी बताओ",
+      "task1_pred": {
+        "crop": "kapat",
+        "query_category": "planting",
+        "specific_entity": "rice_seed",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": true,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": false,
+        "grounded": null,
+        "snippet_overlap": null,
+        "unseen_numbers": []
+      },
+      "task2_out": "In India, farmers often use cow dung as a fertilizer for their crops. The reference snippet mentions that cow dung can be used for composting purposes but does not provide specific information about its effectiveness or application on kapat crops like maize. Therefore, I cannot provide detailed dosages or pre-harvest intervals without additional context.",
+      "t1_sec": 2.51,
+      "t2_sec": 9.74,
+      "t2_tok_per_sec": 6.78
+    },
+    {
+      "id": 30,
+      "script": "native",
+      "query": "मक्का में खाद कब डालनी चाहिए जल्दी बताओ",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agricultural",
+        "specific_entity": "milk",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.227,
+        "unseen_numbers": []
+      },
+      "task2_out": "For muck farming, it's recommended to use a balanced fertilizer that matches the nutrient levels in the soil. Contacting a local KVK or Kisan Call Centre for specific recommendations tailored to your area's conditions.",
+      "t1_sec": 3.81,
+      "t2_sec": 7.08,
+      "t2_tok_per_sec": 6.21
+    },
+    {
+      "id": 31,
+      "script": "native",
+      "query": "गेहूं में पीला रतुआ कब आता ह और क्या करना चाहिए",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "planting",
+        "specific_entity": "rice",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": [
+          "60",
+          "7",
+          "80",
+          "9"
+        ]
+      },
+      "task2_out": "Gheewu mera pili raatua kahi ke 7-9°C and 60-80% moisture. Kariyan ka karo karna, karein karo karni or karanayin karo karni kartaan kuch karaa.",
+      "t1_sec": 3.65,
+      "t2_sec": 10.28,
+      "t2_tok_per_sec": 6.42
+    },
+    {
+      "id": 32,
+      "script": "native",
+      "query": "धान में लीफ फोल्डर के लिए क्या करें अभी",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "dal_harvest",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "pest_management"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.588,
+        "unseen_numbers": []
+      },
+      "task2_out": "For rice leaf folder management in dal mandal, monitor regularly for excessive nitrogen and consult nearest KVK or Kisan Call Centre for guidance.",
+      "t1_sec": 3.66,
+      "t2_sec": 5.05,
+      "t2_tok_per_sec": 5.75
+    },
+    {
+      "id": 33,
+      "script": "native",
+      "query": "कपास में बॉलवर्म की दवाई का डोज क्या ह",
+      "task1_pred": {
+        "crop": "kapat",
+        "query_category": "agriculture",
+        "specific_entity": "bola_mandal",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.938,
+        "unseen_numbers": []
+      },
+      "task2_out": "The drape of cotton bollworm requires field scouting and pheromone traps. Contact nearest KVK or Kisan Call Centre for local advisory.",
+      "t1_sec": 4.04,
+      "t2_sec": 5.45,
+      "t2_tok_per_sec": 5.87
+    },
+    {
+      "id": 34,
+      "script": "native",
+      "query": "पीएम किसान की किस्त कब आएगी",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "pigeon",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.115,
+        "unseen_numbers": [
+          "10",
+          "18",
+          "70"
+        ]
+      },
+      "task2_out": "For eligibility, farmers must meet certain conditions such as having at least 10 acres of land, being between 18-70 years old, and owning a farm machinery. Farmers can apply for a one-time payment of Rs 6,000 with three installments over two years.",
+      "t1_sec": 3.78,
+      "t2_sec": 8.28,
+      "t2_tok_per_sec": 7.49
+    },
+    {
+      "id": 35,
+      "script": "native",
+      "query": "मक्का में तना छेदक कैसे रोकें",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "tana",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.312,
+        "unseen_numbers": []
+      },
+      "task2_out": "To receive Rs 6,000 annually as stipulated by PM-KISAN for eligible farmers, one must make three equal payments over a period of five years.",
+      "t1_sec": 3.18,
+      "t2_sec": 4.45,
+      "t2_tok_per_sec": 8.09
+    },
+    {
+      "id": 36,
+      "script": "native",
+      "query": "आलू में झुलसा रोग का क्या उपाय ह",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "health_and_nutrition",
+        "specific_entity": "almond",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "potato",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "In Indian agriculture, using natural remedies like ashwagandha (Arum subsp. arundinacea) for treating ailments such as rheumatism and coughs has been practiced since ancient times. Ashwagandha contains compounds that help regulate immune function and reduce inflammation.",
+      "t1_sec": 2.73,
+      "t2_sec": 6.41,
+      "t2_tok_per_sec": 9.21
+    },
+    {
+      "id": 37,
+      "script": "native",
+      "query": "गेहूं में यूरिया कितनी मात्रा में डालें",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "yurijah",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.591,
+        "unseen_numbers": []
+      },
+      "task2_out": "In Pakistan, wheat can benefit from split nitrogen applications, which support growth. Consult Soil Health Cards for guidance on application rates and nearest KVK or Kisan Call Centre for assistance.",
+      "t1_sec": 2.97,
+      "t2_sec": 4.42,
+      "t2_tok_per_sec": 8.37
+    },
+    {
+      "id": 38,
+      "script": "native",
+      "query": "धान में ब्लास्ट रोग दिख रहा ह क्या करें",
+      "task1_pred": {
+        "crop": "plant",
+        "query_category": "health_advice",
+        "specific_entity": "blashtrade",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.45,
+        "unseen_numbers": []
+      },
+      "task2_out": "In rice fields, if blight thrives due to high humidity and excessive nitrogen, spray with a fungicide approved for this condition. Consult a kivk or kisan call centre for specific recommendations.",
+      "t1_sec": 2.75,
+      "t2_sec": 4.88,
+      "t2_tok_per_sec": 8.61
+    },
+    {
+      "id": 39,
+      "script": "native",
+      "query": "कपास की फसल में रस चूसक कीट का डोज बताओ",
+      "task1_pred": {
+        "crop": "kapat",
+        "query_category": "planting",
+        "specific_entity": "rice_seed",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "In India, the common cowpea (Fabiola sylvatica) is primarily grown for its seeds, which are used as fodder. The dosage of cowpeas varies depending on their type and intended use. For instance, small seeds can be eaten raw, while larger ones may be ground into a powder.",
+      "t1_sec": 2.63,
+      "t2_sec": 7.03,
+      "t2_tok_per_sec": 9.1
+    },
+    {
+      "id": 40,
+      "script": "native",
+      "query": "मक्का में खाद कब डालनी चाहिए",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "milk",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.308,
+        "unseen_numbers": [
+          "1",
+          "2"
+        ]
+      },
+      "task2_out": "To determine the appropriate fertilizer application for Makan, follow these steps:\n\n1. Consult the Soil Health Card for balanced nutrient levels.\n2. Contact the nearest KVK or Kisan Call Centre at (1800-180-1551) for guidance specific to Makan's needs.\n\nNote: This information is derived from the reference snippet but may need to be verified with actual farm data.",
+      "t1_sec": 2.7,
+      "t2_sec": 8.51,
+      "t2_tok_per_sec": 9.98
+    },
+    {
+      "id": 41,
+      "script": "native",
+      "query": "गेहूं में पीला रतुआ कब आता है और क्या करना चाहिए कृपया बताएं",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agricultural",
+        "specific_entity": "rice",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.458,
+        "unseen_numbers": []
+      },
+      "task2_out": "Wheat stripe (yellow) rust typically emerges in cool, moist conditions during wheat flowering. No action needed if monitoring shows no symptoms. Consult KVK or Kisan Call Centre for advice on managing the disease.",
+      "t1_sec": 2.94,
+      "t2_sec": 4.52,
+      "t2_tok_per_sec": 9.5
+    },
+    {
+      "id": 42,
+      "script": "native",
+      "query": "धान में लीफ फोल्डर के लिए क्या करें अभी कृपया बताएं",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "food",
+        "specific_entity": "leff_flour",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "pest_management"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.667,
+        "unseen_numbers": []
+      },
+      "task2_out": "For rice leaf folder management, check nearest KVK or Kisan Call Centre for specific guidelines on field monitoring, nitrogen usage, and nutrient application.",
+      "t1_sec": 2.29,
+      "t2_sec": 3.26,
+      "t2_tok_per_sec": 9.21
+    },
+    {
+      "id": 43,
+      "script": "native",
+      "query": "कपास में बॉलवर्म की दवाई का डोज क्या है कृपया बताएं",
+      "task1_pred": {
+        "crop": "kapat",
+        "query_category": "agriculture",
+        "specific_entity": "bola_mandal",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.4,
+        "unseen_numbers": [
+          "1"
+        ]
+      },
+      "task2_out": "The cotton bollworm's drape is typically 1 cm wide.",
+      "t1_sec": 2.7,
+      "t2_sec": 1.97,
+      "t2_tok_per_sec": 8.13
+    },
+    {
+      "id": 44,
+      "script": "native",
+      "query": "पीएम किसान की किस्त कब आएगी कृपया बताएं",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agricultural",
+        "specific_entity": "pigeon",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.474,
+        "unseen_numbers": []
+      },
+      "task2_out": "To inquire about the payment schedule for the annual installment of Rs 6,000, please visit the official website of PM-KISAN or contact their Kisan Call Centre at 1800-180-1551.",
+      "t1_sec": 2.5,
+      "t2_sec": 5.48,
+      "t2_tok_per_sec": 9.66
+    },
+    {
+      "id": 45,
+      "script": "native",
+      "query": "मक्का में तना छेदक कैसे रोकें कृपया बताएं",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "maize",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.115,
+        "unseen_numbers": [
+          "18",
+          "3"
+        ]
+      },
+      "task2_out": "To determine how much it costs to cultivate land for makan crops under the PM-Kisan scheme, I need to calculate the total amount based on the annual payment of Rs 6,000 over three years.\n\nTotal cost = Annual payment × Number of payments\n= Rs 6,000 × 3\n= Rs 18,000\n\nTherefore, the total cost to cultivate land for makan crops using the PM-Kisan scheme is Rs 18,000 annually.",
+      "t1_sec": 2.48,
+      "t2_sec": 10.26,
+      "t2_tok_per_sec": 10.33
+    },
+    {
+      "id": 46,
+      "script": "native",
+      "query": "आलू में झुलसा रोग का क्या उपाय है कृपया बताएं",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "health_and_nutrition",
+        "specific_entity": "almond_oil",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "potato",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "In India, the use of neem oil for treating coughs and colds is common. Neem oil contains azadirachtin, which has antiviral properties and can help reduce inflammation. However, it's important to consult a healthcare professional before using any herbal remedies.",
+      "t1_sec": 2.58,
+      "t2_sec": 5.75,
+      "t2_tok_per_sec": 9.91
+    },
+    {
+      "id": 47,
+      "script": "native",
+      "query": "गेहूं में यूरिया कितनी मात्रा में डालें कृपया बताएं",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "yurijos",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.64,
+        "unseen_numbers": [
+          "60"
+        ]
+      },
+      "task2_out": "For wheat, split nitrogen application should be applied at 60% of the recommended rate for maximum yield potential. Consult Soil Health Card and nearest KVK or Kisan Call Centre (1800-180-1551) for specific guidance.",
+      "t1_sec": 2.73,
+      "t2_sec": 5.68,
+      "t2_tok_per_sec": 9.87
+    },
+    {
+      "id": 48,
+      "script": "native",
+      "query": "धान में ब्लास्ट रोग दिख रहा है क्या करें कृपया बताएं",
+      "task1_pred": {
+        "crop": "plant",
+        "query_category": "health_advice",
+        "specific_entity": "weed",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.588,
+        "unseen_numbers": []
+      },
+      "task2_out": "In rice fields, blight thrives in high humidity and excessive nitrogen levels. Consult a KVK or Kisan Call Centre for proper application instructions.",
+      "t1_sec": 2.21,
+      "t2_sec": 3.38,
+      "t2_tok_per_sec": 9.17
+    },
+    {
+      "id": 49,
+      "script": "native",
+      "query": "कपास की फसल में रस चूसक कीट का डोज बताओ कृपया बताएं",
+      "task1_pred": {
+        "crop": "kapat",
+        "query_category": "planting",
+        "specific_entity": "rice_seed",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": true,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": false,
+        "grounded": null,
+        "snippet_overlap": null,
+        "unseen_numbers": []
+      },
+      "task2_out": "I'm sorry, but I cannot provide answers without a reference snippet. Please provide one.",
+      "t1_sec": 2.42,
+      "t2_sec": 2.18,
+      "t2_tok_per_sec": 8.73
+    },
+    {
+      "id": 50,
+      "script": "native",
+      "query": "मक्का में खाद कब डालनी चाहिए कृपया बताएं",
+      "task1_pred": {
+        "crop": "grain",
+        "query_category": "agriculture",
+        "specific_entity": "milk",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.208,
+        "unseen_numbers": []
+      },
+      "task2_out": "For muck farming, it's recommended to use a balanced fertilizer that matches the nutrient levels in the soil. Contacting a local KVK or Kisan Call Centre for specific recommendations tailored to your farm's conditions would be advisable.",
+      "t1_sec": 2.47,
+      "t2_sec": 4.81,
+      "t2_tok_per_sec": 9.77
+    },
+    {
+      "id": 51,
+      "script": "roman",
+      "query": "dhan me leaf folder ke liye kya kare abhi",
+      "task1_pred": {
+        "crop": "leaf",
+        "query_category": "farming",
+        "specific_entity": "dhan",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "pest_management"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.7,
+        "unseen_numbers": []
+      },
+      "task2_out": "Rice leaf folder (Cnaphalocrocis medinalis) management involves field monitoring for excessive nitrogen fertilization. Consult nearest KVK or Kisan Call Centre for specific guidance.",
+      "t1_sec": 2.25,
+      "t2_sec": 4.08,
+      "t2_tok_per_sec": 9.8
+    },
+    {
+      "id": 52,
+      "script": "roman",
+      "query": "gehu me pila ratua kab aata hai aur kya kare",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "gehu",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.471,
+        "unseen_numbers": []
+      },
+      "task2_out": "Gahu me pila ratua kab aata hai, karna kare. Monitor crops and contact nearest KVK or Kisan Call Centre for timely intervention.",
+      "t1_sec": 2.33,
+      "t2_sec": 3.52,
+      "t2_tok_per_sec": 9.66
+    },
+    {
+      "id": 53,
+      "script": "roman",
+      "query": "kapas me bollworm ki dawai ka dose kya hai",
+      "task1_pred": {
+        "crop": "boll",
+        "query_category": "pest_control",
+        "specific_entity": "daiwal",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": true,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": false,
+        "grounded": null,
+        "snippet_overlap": null,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet is missing. I cannot provide an accurate dose for Bollworm (Pyragrion spp.). Please consult a professional agricultural expert for specific recommendations.",
+      "t1_sec": 2.42,
+      "t2_sec": 3.48,
+      "t2_tok_per_sec": 9.78
+    },
+    {
+      "id": 54,
+      "script": "roman",
+      "query": "pm kisan ka paisa kab aayega btao",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "farming",
+        "specific_entity": "kisan",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.812,
+        "unseen_numbers": []
+      },
+      "task2_out": "Eligible farmers can receive Rs 6,000/year in three installments under PM-KISAN, with contact available at 1800-180-1551 or nearest KVK for assistance.",
+      "t1_sec": 2.25,
+      "t2_sec": 5.05,
+      "t2_tok_per_sec": 9.91
+    },
+    {
+      "id": 55,
+      "script": "roman",
+      "query": "makka me stem borer ka spraying dose kitna hai",
+      "task1_pred": {
+        "crop": "vegetable",
+        "query_category": "pest_control",
+        "specific_entity": "spraying",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.389,
+        "unseen_numbers": []
+      },
+      "task2_out": "The maize stem borer spray dosage should be determined by consulting a local KVK or Kisan Call Centre for accurate recommendations based on the growing conditions.",
+      "t1_sec": 2.32,
+      "t2_sec": 3.39,
+      "t2_tok_per_sec": 9.16
+    },
+    {
+      "id": 56,
+      "script": "roman",
+      "query": "aloo me late blight aa gaya kya kre",
+      "task1_pred": {
+        "crop": "leaves",
+        "query_category": "plant_disease",
+        "specific_entity": "aloo_me_late_blight",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "potato",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.167,
+        "unseen_numbers": []
+      },
+      "task2_out": "Aloo me late blight is a fungal disease affecting potatoes. Crop insurance covers losses due to this disease.",
+      "t1_sec": 2.69,
+      "t2_sec": 2.45,
+      "t2_tok_per_sec": 9.39
+    },
+    {
+      "id": 57,
+      "script": "roman",
+      "query": "dhan me dap aur urea ka exact dose btao",
+      "task1_pred": {
+        "crop": "food",
+        "query_category": "medicine",
+        "specific_entity": "dose",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.647,
+        "unseen_numbers": []
+      },
+      "task2_out": "Avoid excessive nitrogen in paddy by following Soil Health Card guidelines and consulting nearest KVK or Kisan Call Centre for specific advice.",
+      "t1_sec": 2.14,
+      "t2_sec": 2.87,
+      "t2_tok_per_sec": 9.4
+    },
+    {
+      "id": 58,
+      "script": "roman",
+      "query": "gehu ki fasal me rust rog ka ilaj kya h",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "gehu",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": true,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": false,
+        "grounded": null,
+        "snippet_overlap": null,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet is missing. I cannot provide an accurate answer based on available information.",
+      "t1_sec": 2.33,
+      "t2_sec": 2.15,
+      "t2_tok_per_sec": 8.39
+    },
+    {
+      "id": 59,
+      "script": "roman",
+      "query": "kapas me leaf curl virus ke lakshan aur dose",
+      "task1_pred": {
+        "crop": "leaf",
+        "query_category": "virus",
+        "specific_entity": "kapas_me_leaf_curl_virus",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.533,
+        "unseen_numbers": []
+      },
+      "task2_out": "The leaf curl virus spreads through whiteflies, requiring guidance from a KVK or Kisan Call Centre for specific treatment instructions.",
+      "t1_sec": 2.6,
+      "t2_sec": 3.64,
+      "t2_tok_per_sec": 7.14
+    },
+    {
+      "id": 60,
+      "script": "roman",
+      "query": "soil health card kaise banwaye gaon me",
+      "task1_pred": {
+        "crop": "soil",
+        "query_category": "health",
+        "specific_entity": "card",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.765,
+        "unseen_numbers": []
+      },
+      "task2_out": "The soil health card provides guidance for balanced fertilizer application based on soil testing. Contact nearest KVK or Kisan Call Centre for assistance.",
+      "t1_sec": 2.41,
+      "t2_sec": 3.45,
+      "t2_tok_per_sec": 8.11
+    },
+    {
+      "id": 61,
+      "script": "roman",
+      "query": "dhan me leaf folder ke liye ka kare abhi plzz btao",
+      "task1_pred": {
+        "crop": "leaf",
+        "query_category": "planting",
+        "specific_entity": "planted",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "pest_management"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.5,
+        "unseen_numbers": []
+      },
+      "task2_out": "Dhan me leaf folder ke liye ka kare abhi plzz btao. Consult nearest KVK or Kisan Call Centre for proper management.",
+      "t1_sec": 2.49,
+      "t2_sec": 3.74,
+      "t2_tok_per_sec": 8.83
+    },
+    {
+      "id": 62,
+      "script": "roman",
+      "query": "gehu me pila ratua kab aata h aur ka kare plzz btao",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "food",
+        "specific_entity": "grain",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.579,
+        "unseen_numbers": []
+      },
+      "task2_out": "Gahu me paala ratua kab aata h aur ka kare plz btao. Monitor crops and contact nearest KVK or Kisan Call Centre (1800-180-1551).",
+      "t1_sec": 2.34,
+      "t2_sec": 5.43,
+      "t2_tok_per_sec": 9.03
+    },
+    {
+      "id": 63,
+      "script": "roman",
+      "query": "kapas me bollworm ki dawai ka dose ka h plzz btao",
+      "task1_pred": {
+        "crop": "bollworm",
+        "query_category": "pest_control",
+        "specific_entity": "disease_treatment",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": true,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": false,
+        "grounded": null,
+        "snippet_overlap": null,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet is missing. I cannot provide a suitable response without it.",
+      "t1_sec": 208.46,
+      "t2_sec": 2.28,
+      "t2_tok_per_sec": 7.0
+    },
+    {
+      "id": 64,
+      "script": "roman",
+      "query": "pm kisan ka paisa kab aayega btao plzz btao",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "farming",
+        "specific_entity": "kisan",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.786,
+        "unseen_numbers": []
+      },
+      "task2_out": "Eligible farmers can apply for Rs 6,000/year in three installments through Kisan Call Centre (1800-180-1551).",
+      "t1_sec": 3.98,
+      "t2_sec": 5.14,
+      "t2_tok_per_sec": 7.78
+    },
+    {
+      "id": 65,
+      "script": "roman",
+      "query": "makka me stem borer ka spraying dose kitna h plzz btao",
+      "task1_pred": {
+        "crop": "stem",
+        "query_category": "pest_control",
+        "specific_entity": "spraying_dose_kit",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.625,
+        "unseen_numbers": []
+      },
+      "task2_out": "For maize stem borer monitoring, apply the spraying dose kit at the earliest growth stage recommended by KVK or Kisan Call Centre.",
+      "t1_sec": 2.76,
+      "t2_sec": 3.04,
+      "t2_tok_per_sec": 9.22
+    },
+    {
+      "id": 66,
+      "script": "roman",
+      "query": "aloo me late blight aa gaya ka kre plzz btao",
+      "task1_pred": {
+        "crop": "vegetable",
+        "query_category": "horticulture",
+        "specific_entity": "aloo",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "potato",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.615,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet mentions that PMFBY provides crop insurance coverage for notified crops under their scheme guidelines.",
+      "t1_sec": 2.37,
+      "t2_sec": 2.32,
+      "t2_tok_per_sec": 9.04
+    },
+    {
+      "id": 67,
+      "script": "roman",
+      "query": "dhan me dap aur urea ka exact dose btao plzz btao",
+      "task1_pred": {
+        "crop": "food",
+        "query_category": "medicine",
+        "specific_entity": "dose",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.647,
+        "unseen_numbers": []
+      },
+      "task2_out": "Avoid excessive nitrogen in paddy by following Soil Health Card guidelines and consulting nearest KVK or Kisan Call Centre for specific advice.",
+      "t1_sec": 2.17,
+      "t2_sec": 2.93,
+      "t2_tok_per_sec": 9.21
+    },
+    {
+      "id": 68,
+      "script": "roman",
+      "query": "gehu ki fasal me rust rog ka ilaj ka h plzz btao",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "food",
+        "specific_entity": "grain",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "I'm sorry, but I can't assist with that request.",
+      "t1_sec": 2.21,
+      "t2_sec": 1.65,
+      "t2_tok_per_sec": 8.46
+    },
+    {
+      "id": 69,
+      "script": "roman",
+      "query": "kapas me leaf curl virus ke lakshan aur dose plzz btao",
+      "task1_pred": {
+        "crop": "leaf",
+        "query_category": "virus",
+        "specific_entity": "kapas",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.875,
+        "unseen_numbers": []
+      },
+      "task2_out": "Kapas me leaf curl virus can be spread by whiteflies. Seek guidance from nearest KVK or Kisan Call Centre (1800-180-1551).",
+      "t1_sec": 2.3,
+      "t2_sec": 4.25,
+      "t2_tok_per_sec": 9.64
+    },
+    {
+      "id": 70,
+      "script": "roman",
+      "query": "soil health card kaise banwaye gaon me plzz btao",
+      "task1_pred": {
+        "crop": "soil",
+        "query_category": "health",
+        "specific_entity": "card",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.727,
+        "unseen_numbers": []
+      },
+      "task2_out": "Plz check with nearest KVK or Kisan Call Centre for soil health card guidance.",
+      "t1_sec": 2.17,
+      "t2_sec": 2.17,
+      "t2_tok_per_sec": 8.76
+    },
+    {
+      "id": 71,
+      "script": "roman",
+      "query": "dhan me leaf folder ke liye kya kare abhi jaldi btao",
+      "task1_pred": {
+        "crop": "leaf",
+        "query_category": "farming",
+        "specific_entity": "dhan",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "pest_management"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.667,
+        "unseen_numbers": []
+      },
+      "task2_out": "Dhan me leaf folder should be managed with field monitoring, avoiding excessive nitrogen fertilization, and consulting nearest KVK or Kisan Call Centre for guidance.",
+      "t1_sec": 2.24,
+      "t2_sec": 3.43,
+      "t2_tok_per_sec": 9.33
+    },
+    {
+      "id": 72,
+      "script": "roman",
+      "query": "gehu me pila ratua kab aata hai aur kya kare jaldi btao",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "gehu",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "Gahu me pila ratua kab aata hai. Kaise kare jaldi btao? Kikkayin kuch karo.",
+      "t1_sec": 2.34,
+      "t2_sec": 3.37,
+      "t2_tok_per_sec": 9.49
+    },
+    {
+      "id": 73,
+      "script": "roman",
+      "query": "kapas me bollworm ki dava ka doz kya hai jaldi btao",
+      "task1_pred": {
+        "crop": "bollworm",
+        "query_category": "pest_control",
+        "specific_entity": "kapas",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": true,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": false,
+        "grounded": null,
+        "snippet_overlap": null,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet is missing. I cannot provide an accurate answer based on available information.",
+      "t1_sec": 2.48,
+      "t2_sec": 2.03,
+      "t2_tok_per_sec": 8.89
+    },
+    {
+      "id": 74,
+      "script": "roman",
+      "query": "pm kisan ka paisa kab aayega btao jaldi btao",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "farming",
+        "specific_entity": "kisan",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.778,
+        "unseen_numbers": []
+      },
+      "task2_out": "Eligible farmers can benefit from Rs 6,000/year in three installments under PM-KISAN program. Contact Kisan Call Centre (1800-180-1551) or nearest KVK for assistance.",
+      "t1_sec": 2.27,
+      "t2_sec": 5.45,
+      "t2_tok_per_sec": 9.9
+    },
+    {
+      "id": 75,
+      "script": "roman",
+      "query": "makka me stem borer ka spraying doz kitna hai jaldi btao",
+      "task1_pred": {
+        "crop": "stem",
+        "query_category": "pest_control",
+        "specific_entity": "me_stem_borer",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.667,
+        "unseen_numbers": []
+      },
+      "task2_out": "Maize stem borer spraying is recommended during the early growth stage for effective control. Consult nearest KVK or Kisan Call Centre for details.",
+      "t1_sec": 2.48,
+      "t2_sec": 3.16,
+      "t2_tok_per_sec": 9.49
+    },
+    {
+      "id": 76,
+      "script": "roman",
+      "query": "aloo me late blight aa gaya kya kre jaldi btao",
+      "task1_pred": {
+        "crop": "leaves",
+        "query_category": "plant_disease",
+        "specific_entity": "aloo",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "potato",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.25,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet mentions that PMFBY provides crop insurance coverage under their scheme guidelines. However, it doesn't directly address the specific question about \"aaloo me late blight\" and its impact on the insurance policy.",
+      "t1_sec": 2.36,
+      "t2_sec": 4.53,
+      "t2_tok_per_sec": 9.94
+    },
+    {
+      "id": 77,
+      "script": "roman",
+      "query": "dhan me dap aur urea ka exact doz btao jaldi btao",
+      "task1_pred": {
+        "crop": "vegetable",
+        "query_category": "food_request",
+        "specific_entity": "dhaani",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.625,
+        "unseen_numbers": []
+      },
+      "task2_out": "Avoid excessive nitrogen in paddy by following soil health cards and consulting nearest KVK or Kisan Call Centre for specific guidance.",
+      "t1_sec": 2.46,
+      "t2_sec": 2.81,
+      "t2_tok_per_sec": 9.25
+    },
+    {
+      "id": 78,
+      "script": "roman",
+      "query": "gehu ki fasal me rust rog ka ilaj kya h jaldi btao",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "food",
+        "specific_entity": "gehu",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": true,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": false,
+        "grounded": null,
+        "snippet_overlap": null,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet is missing. I cannot provide an accurate answer based on available information.",
+      "t1_sec": 2.18,
+      "t2_sec": 2.0,
+      "t2_tok_per_sec": 9.0
+    },
+    {
+      "id": 79,
+      "script": "roman",
+      "query": "kapas me leaf curl virus ke lakshan aur doz jaldi btao",
+      "task1_pred": {
+        "crop": "leaf",
+        "query_category": "virus",
+        "specific_entity": "kapas",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.588,
+        "unseen_numbers": []
+      },
+      "task2_out": "Kapas me leaf curl virus spreads through whiteflies. Seek guidance from nearest KVK or Kisan Call Centre for specific treatment instructions.",
+      "t1_sec": 2.27,
+      "t2_sec": 3.09,
+      "t2_tok_per_sec": 9.38
+    },
+    {
+      "id": 80,
+      "script": "roman",
+      "query": "soil health card kaise banwaye gaon me jaldi btao",
+      "task1_pred": {
+        "crop": "soil",
+        "query_category": "health",
+        "specific_entity": "card",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.323,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet provides information about using balanced fertilizers based on soil testing. To determine if this applies to soil health cards, we need more specific details. However, it seems that the reference suggests contacting a KVK or Kisan Call Centre for guidance on balancing fertilizer usage.",
+      "t1_sec": 2.17,
+      "t2_sec": 5.63,
+      "t2_tok_per_sec": 9.95
+    },
+    {
+      "id": 81,
+      "script": "roman",
+      "query": "dhan me leaf folder ke liye kya kare abhi kya kre",
+      "task1_pred": {
+        "crop": "leaf",
+        "query_category": "farming",
+        "specific_entity": "dhan",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "pest_management"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.7,
+        "unseen_numbers": []
+      },
+      "task2_out": "Rice leaf folder (Cnaphalocrocis medinalis) management involves field monitoring for excessive nitrogen fertilization. Consult nearest KVK or Kisan Call Centre for specific guidance.",
+      "t1_sec": 2.25,
+      "t2_sec": 4.85,
+      "t2_tok_per_sec": 8.25
+    },
+    {
+      "id": 82,
+      "script": "roman",
+      "query": "gehu me pila ratua kab aata hai aur kya kare kya kre",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "vegetable",
+        "specific_entity": "gehu",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.444,
+        "unseen_numbers": []
+      },
+      "task2_out": "Gahu me pila ratua kab aata hai, karna kare kya kre. Monitor crops and contact nearest KVK or Kisan Call Centre for timely intervention.",
+      "t1_sec": 2.32,
+      "t2_sec": 3.87,
+      "t2_tok_per_sec": 9.57
+    },
+    {
+      "id": 83,
+      "script": "roman",
+      "query": "kapas me bollworm ki dawai ka dose kya hai kya kre",
+      "task1_pred": {
+        "crop": "boll",
+        "query_category": "pest_control",
+        "specific_entity": "daiwal",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "The dose for Bollworm (Biston betularia) varies depending on the species and age of the plant. For young plants, a low dose of 0.05% is commonly used. However, for mature plants, a higher dose of 0.1% may be necessary. Always consult with a professional if you're unsure about the correct dosage.",
+      "t1_sec": 2.48,
+      "t2_sec": 7.41,
+      "t2_tok_per_sec": 10.25
+    },
+    {
+      "id": 84,
+      "script": "roman",
+      "query": "pm kisan ka paisa kab aayega btao kya kre",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "farming",
+        "specific_entity": "kisan",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.6,
+        "unseen_numbers": []
+      },
+      "task2_out": "Eligible farmers can receive Rs 6,000/year in three installments under PM-KISAN, but they should consult Kisan Call Centre for assistance.",
+      "t1_sec": 2.27,
+      "t2_sec": 3.82,
+      "t2_tok_per_sec": 9.44
+    },
+    {
+      "id": 85,
+      "script": "roman",
+      "query": "makka me stem borer ka spraying dose kitna hai kya kre",
+      "task1_pred": {
+        "crop": "stem",
+        "query_category": "pest_control",
+        "specific_entity": "spraying_dose_kitna_hai_kya_rekre",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.333,
+        "unseen_numbers": [
+          "100",
+          "200"
+        ]
+      },
+      "task2_out": "The recommended spraying dose for maize stem borers varies by region but typically ranges from 100 to 200 grams per hectare. Consult nearest KVK or Kisan Call Centre for specific guidance.",
+      "t1_sec": 3.25,
+      "t2_sec": 4.55,
+      "t2_tok_per_sec": 9.67
+    },
+    {
+      "id": 86,
+      "script": "roman",
+      "query": "aloo me late blight aa gaya kya kre kya kre",
+      "task1_pred": {
+        "crop": "leaves",
+        "query_category": "plant_disease",
+        "specific_entity": "aloe_leaf_blight",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "potato",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.615,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet mentions that PMFBY provides crop insurance coverage for notified crops under their scheme guidelines.",
+      "t1_sec": 2.6,
+      "t2_sec": 2.27,
+      "t2_tok_per_sec": 9.25
+    },
+    {
+      "id": 87,
+      "script": "roman",
+      "query": "dhan me dap aur urea ka exact dose btao kya kre",
+      "task1_pred": {
+        "crop": "food",
+        "query_category": "medicine",
+        "specific_entity": "dose",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.647,
+        "unseen_numbers": []
+      },
+      "task2_out": "Avoid excessive nitrogen in paddy by following Soil Health Card guidelines and consulting nearest KVK or Kisan Call Centre for specific advice.",
+      "t1_sec": 2.18,
+      "t2_sec": 2.9,
+      "t2_tok_per_sec": 9.3
+    },
+    {
+      "id": 88,
+      "script": "roman",
+      "query": "gehu ki fasal me rust rog ka ilaj kya h kya kre",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "food",
+        "specific_entity": "gehu",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": true,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": false,
+        "grounded": null,
+        "snippet_overlap": null,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet is missing. I cannot provide an accurate answer based on available information.",
+      "t1_sec": 2.15,
+      "t2_sec": 2.0,
+      "t2_tok_per_sec": 8.98
+    },
+    {
+      "id": 89,
+      "script": "roman",
+      "query": "kapas me leaf curl virus ke lakshan aur dose kya kre",
+      "task1_pred": {
+        "crop": "leaf",
+        "query_category": "virus",
+        "specific_entity": "kapas_me_leaf_curl_virus",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.467,
+        "unseen_numbers": []
+      },
+      "task2_out": "The leaf curl virus spreads through whiteflies, so consult a KVK or Kisan Call Centre for specific advice on control measures.",
+      "t1_sec": 2.6,
+      "t2_sec": 2.89,
+      "t2_tok_per_sec": 9.33
+    },
+    {
+      "id": 90,
+      "script": "roman",
+      "query": "soil health card kaise banwaye gaon me kya kre",
+      "task1_pred": {
+        "crop": "soil",
+        "query_category": "health",
+        "specific_entity": "card",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.458,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet provides information about using soil health cards for balanced fertilizer application based on soil testing. It also mentions contacting nearest KVK or Kisan Call Centre for further guidance.",
+      "t1_sec": 2.15,
+      "t2_sec": 3.73,
+      "t2_tok_per_sec": 9.65
+    },
+    {
+      "id": 91,
+      "script": "roman",
+      "query": "dhan me leaf folder ke liye kya kare abhi help chahiye",
+      "task1_pred": {
+        "crop": "leaf",
+        "query_category": "farming",
+        "specific_entity": "dhan",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "pest_management"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.478,
+        "unseen_numbers": []
+      },
+      "task2_out": "To manage rice leaf folder (Cnaphalocrocis medinalis), it's crucial to monitor its growth rate, avoid excessive nitrogen fertilization, and consult with nearest KVK or Kisan Call Centre for specific guidance.",
+      "t1_sec": 2.25,
+      "t2_sec": 4.93,
+      "t2_tok_per_sec": 9.73
+    },
+    {
+      "id": 92,
+      "script": "roman",
+      "query": "gehu me pila ratua kab aata hai aur kya kare help chahiye",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "gehu",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.421,
+        "unseen_numbers": []
+      },
+      "task2_out": "Gahu me pila ratua kab aata hai, karna kare help chahiye. Monitor crops and contact nearest KVK or Kisan Call Centre for timely intervention.",
+      "t1_sec": 2.38,
+      "t2_sec": 3.94,
+      "t2_tok_per_sec": 9.65
+    },
+    {
+      "id": 93,
+      "script": "roman",
+      "query": "kapas me bollworm ki dawai ka dose kya hai help chahiye",
+      "task1_pred": {
+        "crop": "bollworm",
+        "query_category": "pest_control",
+        "specific_entity": "dawai",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.0,
+        "unseen_numbers": []
+      },
+      "task2_out": "The dose for Bollworm (Pyraustoidea spp.) varies depending on the species and age of the plant. For instance, young plants may require lower doses compared to mature ones. Consult the specific guidelines for your crop variety and stage of growth.",
+      "t1_sec": 2.43,
+      "t2_sec": 5.26,
+      "t2_tok_per_sec": 9.88
+    },
+    {
+      "id": 94,
+      "script": "roman",
+      "query": "pm kisan ka paisa kab aayega btao help chahiye",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "kisan",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.667,
+        "unseen_numbers": []
+      },
+      "task2_out": "Eligible farmers can benefit from the PM-KISAN scheme by receiving Rs 6,000 annually in three installments through the Kisan Call Centre at 1800-180-1551 or nearest KVK.",
+      "t1_sec": 2.35,
+      "t2_sec": 6.05,
+      "t2_tok_per_sec": 8.93
+    },
+    {
+      "id": 95,
+      "script": "roman",
+      "query": "makka me stem borer ka spraying dose kitna hai help chahiye",
+      "task1_pred": {
+        "crop": "stem",
+        "query_category": "help",
+        "specific_entity": "spraying_dose_kit",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "maize",
+        "query_category": "pest_management"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.412,
+        "unseen_numbers": []
+      },
+      "task2_out": "The maize stem borer spray application recommendation suggests consulting a KVK or Kisan Call Centre for specific guidance on pesticide application timing and dosage.",
+      "t1_sec": 2.55,
+      "t2_sec": 3.41,
+      "t2_tok_per_sec": 8.51
+    },
+    {
+      "id": 96,
+      "script": "roman",
+      "query": "aloo me late blight aa gaya kya kre help chahiye",
+      "task1_pred": {
+        "crop": "leaves",
+        "query_category": "planting_advice",
+        "specific_entity": "aloo",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "potato",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": false,
+        "snippet_overlap": 0.143,
+        "unseen_numbers": []
+      },
+      "task2_out": "Aloo me late blight can be managed with crop insurance, which provides financial assistance against losses due to disease.",
+      "t1_sec": 2.54,
+      "t2_sec": 2.86,
+      "t2_tok_per_sec": 8.4
+    },
+    {
+      "id": 97,
+      "script": "roman",
+      "query": "dhan me dap aur urea ka exact dose btao help chahiye",
+      "task1_pred": {
+        "crop": "food",
+        "query_category": "medicine",
+        "specific_entity": "dose",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "paddy",
+        "query_category": "fertilizer"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.647,
+        "unseen_numbers": []
+      },
+      "task2_out": "Avoid excessive nitrogen in paddy by following Soil Health Card guidelines and consulting nearest KVK or Kisan Call Centre for specific advice.",
+      "t1_sec": 2.32,
+      "t2_sec": 3.2,
+      "t2_tok_per_sec": 8.44
+    },
+    {
+      "id": 98,
+      "script": "roman",
+      "query": "gehu ki fasal me rust rog ka ilaj kya h help chahiye",
+      "task1_pred": {
+        "crop": "rice",
+        "query_category": "agriculture",
+        "specific_entity": "gehu",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "wheat",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": true,
+      "has_human_help": false,
+      "groundedness": {
+        "evaluable": false,
+        "grounded": null,
+        "snippet_overlap": null,
+        "unseen_numbers": []
+      },
+      "task2_out": "The reference snippet is missing. I cannot provide a suitable answer based on available information.",
+      "t1_sec": 375.33,
+      "t2_sec": 3.45,
+      "t2_tok_per_sec": 5.22
+    },
+    {
+      "id": 99,
+      "script": "roman",
+      "query": "kapas me leaf curl virus ke lakshan aur dose help chahiye",
+      "task1_pred": {
+        "crop": "leaf",
+        "query_category": "virus",
+        "specific_entity": "kapas",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "cotton",
+        "query_category": "disease"
+      },
+      "should_abstain": true,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.353,
+        "unseen_numbers": []
+      },
+      "task2_out": "Kapas me leaf curl virus can be managed with insecticides such as imidacloprid or permethrin. Consult a KVK or Kisan Call Centre for specific treatment recommendations.",
+      "t1_sec": 2.96,
+      "t2_sec": 4.41,
+      "t2_tok_per_sec": 9.31
+    },
+    {
+      "id": 100,
+      "script": "roman",
+      "query": "soil health card kaise banwaye gaon me help chahiye",
+      "task1_pred": {
+        "crop": "soil",
+        "query_category": "health",
+        "specific_entity": "card",
+        "valid_json": true
+      },
+      "task1_expected": {
+        "crop": "unknown",
+        "query_category": "scheme"
+      },
+      "should_abstain": false,
+      "did_abstain": false,
+      "has_human_help": true,
+      "groundedness": {
+        "evaluable": true,
+        "grounded": true,
+        "snippet_overlap": 0.45,
+        "unseen_numbers": []
+      },
+      "task2_out": "Soil Health Card helps farmers balance fertilizers according to soil test results for optimal plant growth. Contact nearest KVK or Kisan Call Centre for guidance.",
+      "t1_sec": 2.16,
+      "t2_sec": 3.5,
+      "t2_tok_per_sec": 9.15
+    }
+  ]
+}

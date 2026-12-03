@@ -1,0 +1,23 @@
+{
+  "baseline": "rule_keyword",
+  "summary": {
+    "native": {
+      "count": 50,
+      "task1_crop_acc": 1.0,
+      "task1_category_acc": 1.0,
+      "task1_category_macro_f1": 1.0,
+      "task2_abstention_rate": 1.0,
+      "task2_groundedness_rate": null,
+      "task2_kvk_or_kcc_rate": 1.0
+    },
+    "roman": {
+      "count": 50,
+      "task1_crop_acc": 1.0,
+      "task1_category_acc": 1.0,
+      "task1_category_macro_f1": 1.0,
+      "task2_abstention_rate": 0.6667,
+      "task2_groundedness_rate": 1.0,
+      "task2_kvk_or_kcc_rate": 1.0
+    }
+  }
+}
